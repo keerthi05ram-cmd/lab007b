@@ -1,4 +1,4 @@
 # lab007b
-lab
-anu
-exam
+lab2
+mani
+kee
